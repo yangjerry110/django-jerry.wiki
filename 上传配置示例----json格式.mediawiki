@@ -1,4 +1,4 @@
- {
+{
     "url":["https://www.baidu.com"], -- 必填
     "data":"return document.title", -- 必填
      "params":{
